@@ -1,0 +1,80 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-07-02",
+  "models": {
+    "fast": {
+      "deu": {
+        "filename": "deu.traineddata",
+        "size": 1525436,
+        "sha256": "19d219bbb6672c869d20a9636c6816a81eb9a71796cb93ebe0cb1530e2cdb22d",
+        "lang": "Deutsch (German)",
+        "quality": "fast"
+      },
+      "fra": {
+        "filename": "fra.traineddata",
+        "size": 1130365,
+        "sha256": "ced037562e8c80c13122dece28dd477d399af80911a28791a66a63ac1e3445ca",
+        "lang": "Français (French)",
+        "quality": "fast"
+      },
+      "ita": {
+        "filename": "ita.traineddata",
+        "size": 2701314,
+        "sha256": "b8f89e1e785118dac4d51ae042c029a64edb5c3ee42ef73027a6d412748d8827",
+        "lang": "Italiano (Italian)",
+        "quality": "fast"
+      },
+      "por": {
+        "filename": "por.traineddata",
+        "size": 1982756,
+        "sha256": "c4932b937207a9514b7514d518b931a99938c02a28a5a5a553f8599ed58b7deb",
+        "lang": "Português (Portuguese)",
+        "quality": "fast"
+      }
+    },
+    "best": {
+      "deu": {
+        "filename": "deu.traineddata",
+        "size": 8628461,
+        "sha256": "8407331d6aa0229dc927685c01a7938fc5a641d1a9524f74838cdac599f0d06e",
+        "lang": "Deutsch (German)",
+        "quality": "best"
+      },
+      "eng": {
+        "filename": "eng.traineddata",
+        "size": 15400601,
+        "sha256": "8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba",
+        "lang": "English",
+        "quality": "best"
+      },
+      "fra": {
+        "filename": "fra.traineddata",
+        "size": 3972885,
+        "sha256": "907743d98915c91a3906dfbf6e48b97598346698fe53aaa797e1a064ffcac913",
+        "lang": "Français (French)",
+        "quality": "best"
+      },
+      "ita": {
+        "filename": "ita.traineddata",
+        "size": 8863635,
+        "sha256": "8df9c89176fb93f56bf4b2d4ede04c01c1f31d4b7697fbd76cc336df700f3f38",
+        "lang": "Italiano (Italian)",
+        "quality": "best"
+      },
+      "por": {
+        "filename": "por.traineddata",
+        "size": 8159939,
+        "sha256": "711de9dbb8052067bd42f16b9119967f30bada80d57e2ef24f65d09f531adb04",
+        "lang": "Português (Portuguese)",
+        "quality": "best"
+      },
+      "spa": {
+        "filename": "spa.traineddata",
+        "size": 13570187,
+        "sha256": "e2c1ffdad8b30f26c45d4017a9183d3a7f9aa69e59918be4f88b126fac99ab2c",
+        "lang": "Español (Spanish)",
+        "quality": "best"
+      }
+    }
+  }
+}
